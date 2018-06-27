@@ -1,5 +1,3 @@
-# Simple Example 1
-
 First, we start of with a standard WebApi controller that returns Orders for a given User.  
 
 ```csharp
