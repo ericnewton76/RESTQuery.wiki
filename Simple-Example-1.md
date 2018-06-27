@@ -49,7 +49,7 @@ public UserController : ApiController
 
 ```
 
-Next, we will add filtering.  Filtering is based on [querystring filter expressions](Querystring Filter Expressions).  Filtering (will have) two options, you can either let all the rest of the querystring values represent the filters and expressions to the call, or (coming soon) group all the filters into multiple "filter=" type querystring values, or (coming soon) use a standardized json format.
+Next, we will add filtering.  Filtering is based on [querystring filter expressions](Querystring-Filter-Expressions).  Filtering (will have) two options, you can either let all the rest of the querystring values represent the filters and expressions to the call, or (coming soon) group all the filters into multiple "filter=" type querystring values, or (coming soon) use a standardized json format.
 
 ```csharp
 using RESTQuery;
