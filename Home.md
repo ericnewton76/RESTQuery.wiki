@@ -1,3 +1,4 @@
 Welcome to the RESTQuery wiki!
 
-[Example Usage](Example Usage)
+Examples:
+- [Simple Example 1](Simple Example 1)
